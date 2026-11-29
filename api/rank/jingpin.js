@@ -5,8 +5,8 @@ window.BAIDU_RANK_JINGPIN = {
  "board_code": "jingpin",
  "rank_name": "精品榜（漫剧）",
  "update_freq": "weekly",
- "date": "20261128",
- "date_fmt": "2026-11-28",
+ "date": "20261129",
+ "date_fmt": "2026-11-29",
  "count": 50,
  "total_rows": 50,
  "breakdown": {
@@ -85,7 +85,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "学、卖血、替人坐牢，孤苦病·",
    "summary": "学、卖血、替人坐牢，孤苦病·",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 2,
@@ -118,7 +118,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "本剧为性别错位轻奇幻喜剧，校",
    "summary": "本剧为性别错位轻奇幻喜剧，校",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 3,
@@ -151,7 +151,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "李向阳重生回到1970 年，前世",
    "summary": "李向阳重生回到1970 年，前世",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 4,
@@ -184,7 +184,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "诡异游戏“墨梦复苏”，觉醒SS...",
    "summary": "诡异游戏“墨梦复苏”，觉醒SS...",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 5,
@@ -217,7 +217,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "大夏连年天灾，国师断言紫微星降世后宫可救万民。她身怀龙",
    "summary": "大夏连年天灾，国师断言紫微星降世后宫可救万民。她身怀龙",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 6,
@@ -250,7 +250,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "王汉云前世操劳病逝，重生1983年果断分家掌家。她疼",
    "summary": "王汉云前世操劳病逝，重生1983年果断分家掌家。她疼",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 7,
@@ -283,7 +283,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "陆阳重生回80年代，摆脱原生家",
    "summary": "陆阳重生回80年代，摆脱原生家",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 8,
@@ -316,7 +316,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "现代古籍修复师沈清辞穿越到古",
    "summary": "现代古籍修复师沈清辞穿越到古",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 9,
@@ -344,12 +344,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 9,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "身前往与世隔绝的青山镇。然··",
-   "简介": "身前往与世隔绝的青山镇。然··",
-   "description": "身前往与世隔绝的青山镇。然··",
-   "summary": "身前往与世隔绝的青山镇。然··",
+   "desc": "江玄爷爷病重，为救回爷爷，孤",
+   "简介": "江玄爷爷病重，为救回爷爷，孤",
+   "description": "江玄爷爷病重，为救回爷爷，孤",
+   "summary": "江玄爷爷病重，为救回爷爷，孤",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 10,
@@ -377,12 +377,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 10,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "海事廉洁AI微短剧，共6集，以",
-   "简介": "海事廉洁AI微短剧，共6集，以",
-   "description": "海事廉洁AI微短剧，共6集，以",
-   "summary": "海事廉洁AI微短剧，共6集，以",
+   "desc": "海事廉洁AI微短剧，共6集，以·",
+   "简介": "海事廉洁AI微短剧，共6集，以·",
+   "description": "海事廉洁AI微短剧，共6集，以·",
+   "summary": "海事廉洁AI微短剧，共6集，以·",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 11,
@@ -415,7 +415,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "城隍庙杂役孙圣饱受欺凌，因扮",
    "summary": "城隍庙杂役孙圣饱受欺凌，因扮",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 12,
@@ -443,12 +443,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 12,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "登上诡异海域的渔船。面对凶··",
-   "简介": "登上诡异海域的渔船。面对凶··",
-   "description": "登上诡异海域的渔船。面对凶··",
-   "summary": "登上诡异海域的渔船。面对凶··",
+   "desc": "林天为救治患怪病的弟弟，孤身",
+   "简介": "林天为救治患怪病的弟弟，孤身",
+   "description": "林天为救治患怪病的弟弟，孤身",
+   "summary": "林天为救治患怪病的弟弟，孤身",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 13,
@@ -476,12 +476,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 13,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "死之友讨回公道。乔府暗流涌···",
-   "简介": "死之友讨回公道。乔府暗流涌···",
-   "description": "死之友讨回公道。乔府暗流涌···",
-   "summary": "死之友讨回公道。乔府暗流涌···",
+   "desc": "死之友讨回公道。乔府暗流涌··",
+   "简介": "死之友讨回公道。乔府暗流涌··",
+   "description": "死之友讨回公道。乔府暗流涌··",
+   "summary": "死之友讨回公道。乔府暗流涌··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 14,
@@ -514,7 +514,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "血月高悬，诡异降临。怪物以人",
    "summary": "血月高悬，诡异降临。怪物以人",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 15,
@@ -547,7 +547,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "校园家长足球赛开启，优胜者可",
    "summary": "校园家长足球赛开启，优胜者可",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 16,
@@ -575,12 +575,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 16,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "",
-   "简介": "",
-   "description": "",
-   "summary": "",
+   "desc": "弧儿云沧为洗刷",
+   "简介": "弧儿云沧为洗刷",
+   "description": "弧儿云沧为洗刷",
+   "summary": "弧儿云沧为洗刷",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 17,
@@ -608,12 +608,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 17,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "孙悟空本想在花果山躺平养老，",
-   "简介": "孙悟空本想在花果山躺平养老，",
-   "description": "孙悟空本想在花果山躺平养老，",
-   "summary": "孙悟空本想在花果山躺平养老，",
+   "desc": "没想到天庭、妖界、佛门竟接··",
+   "简介": "没想到天庭、妖界、佛门竟接··",
+   "description": "没想到天庭、妖界、佛门竟接··",
+   "summary": "没想到天庭、妖界、佛门竟接··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 18,
@@ -641,12 +641,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 18,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "故事以东汉末年天下大乱、群雄",
-   "简介": "故事以东汉末年天下大乱、群雄",
-   "description": "故事以东汉末年天下大乱、群雄",
-   "summary": "故事以东汉末年天下大乱、群雄",
+   "desc": "并起为背景，现代图书管理员··",
+   "简介": "并起为背景，现代图书管理员··",
+   "description": "并起为背景，现代图书管理员··",
+   "summary": "并起为背景，现代图书管理员··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 19,
@@ -679,7 +679,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "界，苏墨怀瑞华夏万干生灵图···",
    "summary": "界，苏墨怀瑞华夏万干生灵图···",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 20,
@@ -707,12 +707,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 20,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "澜，惊见自己第七代嫡孙女谢··",
-   "简介": "澜，惊见自己第七代嫡孙女谢··",
-   "description": "澜，惊见自己第七代嫡孙女谢··",
-   "summary": "澜，惊见自己第七代嫡孙女谢··",
+   "desc": "澜，惊见自己第七代嫡孙女谢···",
+   "简介": "澜，惊见自己第七代嫡孙女谢···",
+   "description": "澜，惊见自己第七代嫡孙女谢···",
+   "summary": "澜，惊见自己第七代嫡孙女谢···",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 21,
@@ -745,7 +745,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "程煜在考古现场意外穿越成武道",
    "summary": "程煜在考古现场意外穿越成武道",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 22,
@@ -773,19 +773,19 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 22,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "宋溪月，因七年前意外生女受··",
-   "简介": "宋溪月，因七年前意外生女受··",
-   "description": "宋溪月，因七年前意外生女受··",
-   "summary": "宋溪月，因七年前意外生女受··",
+   "desc": "八零年代，青山村“杀猪西施",
+   "简介": "八零年代，青山村“杀猪西施",
+   "description": "八零年代，青山村“杀猪西施",
+   "summary": "八零年代，青山村“杀猪西施",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 23,
    "rank_no": 23,
-   "title": "诡异复苏：我直接成立749局",
-   "name": "诡异复苏：我直接成立749局",
-   "剧名": "诡异复苏：我直接成立749局",
+   "title": "异复苏：我直接成立749局",
+   "name": "异复苏：我直接成立749局",
+   "剧名": "异复苏：我直接成立749局",
    "cat": "漫剧",
    "分类": "漫剧",
    "series_type": "漫剧",
@@ -806,12 +806,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": null,
    "trend": "new",
    "trend_text": "新",
-   "desc": "入了国安部，却恰逢蓝星诡异··",
-   "简介": "入了国安部，却恰逢蓝星诡异··",
-   "description": "入了国安部，却恰逢蓝星诡异··",
-   "summary": "入了国安部，却恰逢蓝星诡异··",
+   "desc": "",
+   "简介": "",
+   "description": "",
+   "summary": "",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 24,
@@ -844,7 +844,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "蜜林薇薇谋害，重生为一只纯··",
    "summary": "蜜林薇薇谋害，重生为一只纯··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 25,
@@ -872,12 +872,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 25,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "",
-   "简介": "",
-   "description": "",
-   "summary": "",
+   "desc": "赢家弃少赢轩因未觉醒异能，被",
+   "简介": "赢家弃少赢轩因未觉醒异能，被",
+   "description": "赢家弃少赢轩因未觉醒异能，被",
+   "summary": "赢家弃少赢轩因未觉醒异能，被",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 26,
@@ -910,7 +910,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "人，却换来冷漠与误解。失望··",
    "summary": "人，却换来冷漠与误解。失望··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 27,
@@ -938,12 +938,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 27,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "杜克后卫马克，被嘲“软脚虾”.··",
-   "简介": "杜克后卫马克，被嘲“软脚虾”.··",
-   "description": "杜克后卫马克，被嘲“软脚虾”.··",
-   "summary": "杜克后卫马克，被嘲“软脚虾”.··",
+   "desc": "连续两年错失NCAA决赛绝杀的",
+   "简介": "连续两年错失NCAA决赛绝杀的",
+   "description": "连续两年错失NCAA决赛绝杀的",
+   "summary": "连续两年错失NCAA决赛绝杀的",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 28,
@@ -971,12 +971,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 28,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "文明传承断层，龙国在神明播擂··",
-   "简介": "文明传承断层，龙国在神明播擂··",
-   "description": "文明传承断层，龙国在神明播擂··",
-   "summary": "文明传承断层，龙国在神明播擂··",
+   "desc": "文明传承断层，龙国在神明擂···",
+   "简介": "文明传承断层，龙国在神明擂···",
+   "description": "文明传承断层，龙国在神明擂···",
+   "summary": "文明传承断层，龙国在神明擂···",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 29,
@@ -1004,12 +1004,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 29,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "苏”世界，获SSS级死亡回档天·",
-   "简介": "苏”世界，获SSS级死亡回档天·",
-   "description": "苏”世界，获SSS级死亡回档天·",
-   "summary": "苏”世界，获SSS级死亡回档天·",
+   "desc": "苏”世界，获SSS级死亡回档天",
+   "简介": "苏”世界，获SSS级死亡回档天",
+   "description": "苏”世界，获SSS级死亡回档天",
+   "summary": "苏”世界，获SSS级死亡回档天",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 30,
@@ -1042,14 +1042,14 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "陈阳穿越到御兽世界，竟成了一",
    "summary": "陈阳穿越到御兽世界，竟成了一",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 31,
    "rank_no": 31,
-   "title": "高武：开局觉醒四大兽",
-   "name": "高武：开局觉醒四大兽",
-   "剧名": "高武：开局觉醒四大兽",
+   "title": "高武：开局觉醒四大凶兽",
+   "name": "高武：开局觉醒四大凶兽",
+   "剧名": "高武：开局觉醒四大凶兽",
    "cat": "漫剧",
    "分类": "漫剧",
    "series_type": "漫剧",
@@ -1070,12 +1070,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": null,
    "trend": "new",
    "trend_text": "新",
-   "desc": "姐姐的眼泪，父亲的断脉，家族",
-   "简介": "姐姐的眼泪，父亲的断脉，家族",
-   "description": "姐姐的眼泪，父亲的断脉，家族",
-   "summary": "姐姐的眼泪，父亲的断脉，家族",
+   "desc": "的废墟，这一切将江尘逼入绝··",
+   "简介": "的废墟，这一切将江尘逼入绝··",
+   "description": "的废墟，这一切将江尘逼入绝··",
+   "summary": "的废墟，这一切将江尘逼入绝··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 32,
@@ -1108,7 +1108,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "",
    "summary": "",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 33,
@@ -1141,7 +1141,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "现代压力管理大师周衍，在周瑜",
    "summary": "现代压力管理大师周衍，在周瑜",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 34,
@@ -1174,7 +1174,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "在叶思媚五岁那年，算命先生说",
    "summary": "在叶思媚五岁那年，算命先生说",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 35,
@@ -1207,7 +1207,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "青云剑宗圣女沈寂月浴血奋战却",
    "summary": "青云剑宗圣女沈寂月浴血奋战却",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 36,
@@ -1240,7 +1240,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "1978年，沿海渔村孤儿陈江河在",
    "summary": "1978年，沿海渔村孤儿陈江河在",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 37,
@@ -1268,12 +1268,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 37,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "男主林业穿越到一个纹身世界",
-   "简介": "男主林业穿越到一个纹身世界",
-   "description": "男主林业穿越到一个纹身世界",
-   "summary": "男主林业穿越到一个纹身世界",
+   "desc": "开局觉醒天道纹身（河童）失·",
+   "简介": "开局觉醒天道纹身（河童）失·",
+   "description": "开局觉醒天道纹身（河童）失·",
+   "summary": "开局觉醒天道纹身（河童）失·",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 38,
@@ -1306,7 +1306,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "在80年代变革的浪潮中，背负着",
    "summary": "在80年代变革的浪潮中，背负着",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 39,
@@ -1334,19 +1334,19 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 39,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "",
-   "简介": "",
-   "description": "",
-   "summary": "",
+   "desc": "激活复仇系统，开局获得无限··",
+   "简介": "激活复仇系统，开局获得无限··",
+   "description": "激活复仇系统，开局获得无限··",
+   "summary": "激活复仇系统，开局获得无限··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 40,
    "rank_no": 40,
-   "title": "重返90:我在雪乡当货王",
-   "name": "重返90:我在雪乡当货王",
-   "剧名": "重返90:我在雪乡当货王",
+   "title": "重返90：我在雪乡当货王",
+   "name": "重返90：我在雪乡当货王",
+   "剧名": "重返90：我在雪乡当货王",
    "cat": "漫剧",
    "分类": "漫剧",
    "series_type": "漫剧",
@@ -1367,12 +1367,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": null,
    "trend": "new",
    "trend_text": "新",
-   "desc": "统”穿越回90年代雪鹿村，在··",
-   "简介": "统”穿越回90年代雪鹿村，在··",
-   "description": "统”穿越回90年代雪鹿村，在··",
-   "summary": "统”穿越回90年代雪鹿村，在··",
+   "desc": "统”穿越回90年代雪鹿村，在·",
+   "简介": "统”穿越回90年代雪鹿村，在·",
+   "description": "统”穿越回90年代雪鹿村，在·",
+   "summary": "统”穿越回90年代雪鹿村，在·",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 41,
@@ -1400,12 +1400,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 41,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "李易穿越成大乾废太子，觉醒娶",
-   "简介": "李易穿越成大乾废太子，觉醒娶",
-   "description": "李易穿越成大乾废太子，觉醒娶",
-   "summary": "李易穿越成大乾废太子，觉醒娶",
+   "desc": "",
+   "简介": "",
+   "description": "",
+   "summary": "",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 42,
@@ -1433,12 +1433,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 42,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "被退婚、被家族抛弃的双F级···",
-   "简介": "被退婚、被家族抛弃的双F级···",
-   "description": "被退婚、被家族抛弃的双F级···",
-   "summary": "被退婚、被家族抛弃的双F级···",
+   "desc": "被退婚、被家族抛弃的双F级··",
+   "简介": "被退婚、被家族抛弃的双F级··",
+   "description": "被退婚、被家族抛弃的双F级··",
+   "summary": "被退婚、被家族抛弃的双F级··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 43,
@@ -1466,19 +1466,19 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 43,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "国运求生游戏降临，气温骤降至",
-   "简介": "国运求生游戏降临，气温骤降至",
-   "description": "国运求生游戏降临，气温骤降至",
-   "summary": "国运求生游戏降临，气温骤降至",
+   "desc": "绝对零度，选手死亡所属国家··",
+   "简介": "绝对零度，选手死亡所属国家··",
+   "description": "绝对零度，选手死亡所属国家··",
+   "summary": "绝对零度，选手死亡所属国家··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 44,
    "rank_no": 44,
-   "title": "天道咒？抱歉我无敌了",
-   "name": "天道咒？抱歉我无敌了",
-   "剧名": "天道咒？抱歉我无敌了",
+   "title": "天道诅咒？抱歉我无敌了",
+   "name": "天道诅咒？抱歉我无敌了",
+   "剧名": "天道诅咒？抱歉我无敌了",
    "cat": "漫剧",
    "分类": "漫剧",
    "series_type": "漫剧",
@@ -1496,15 +1496,15 @@ window.BAIDU_RANK_JINGPIN = {
    "hot_num": 1550000,
    "heat_metric": "播放",
    "heat_label": "播放(万)",
-   "rank_prev": 44,
-   "trend": "flat",
-   "trend_text": "—",
+   "rank_prev": null,
+   "trend": "new",
+   "trend_text": "新",
    "desc": "穿越者秦浩天生遭天道诅咒、实",
    "简介": "穿越者秦浩天生遭天道诅咒、实",
    "description": "穿越者秦浩天生遭天道诅咒、实",
    "summary": "穿越者秦浩天生遭天道诅咒、实",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 45,
@@ -1532,12 +1532,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 45,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "山村，却发现整个村庄五年前··",
-   "简介": "山村，却发现整个村庄五年前··",
-   "description": "山村，却发现整个村庄五年前··",
-   "summary": "山村，却发现整个村庄五年前··",
+   "desc": "快递员张不二接到爷爷电话回到",
+   "简介": "快递员张不二接到爷爷电话回到",
+   "description": "快递员张不二接到爷爷电话回到",
+   "summary": "快递员张不二接到爷爷电话回到",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 46,
@@ -1565,12 +1565,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 46,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "",
-   "简介": "",
-   "description": "",
-   "summary": "",
+   "desc": "百岁罗寿宴之日，秦长生满心期待",
+   "简介": "百岁罗寿宴之日，秦长生满心期待",
+   "description": "百岁罗寿宴之日，秦长生满心期待",
+   "summary": "百岁罗寿宴之日，秦长生满心期待",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 47,
@@ -1603,7 +1603,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "罗柏是一位“全职业满级”的游戏",
    "summary": "罗柏是一位“全职业满级”的游戏",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 48,
@@ -1636,7 +1636,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "异次元融合世界，凶兽入侵，御",
    "summary": "异次元融合世界，凶兽入侵，御",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 49,
@@ -1664,12 +1664,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 49,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "凶兽入侵，人类觉醒各类职业·",
-   "简介": "凶兽入侵，人类觉醒各类职业·",
-   "description": "凶兽入侵，人类觉醒各类职业·",
-   "summary": "凶兽入侵，人类觉醒各类职业·",
+   "desc": "凶兽入侵，人类觉醒各类职业··",
+   "简介": "凶兽入侵，人类觉醒各类职业··",
+   "description": "凶兽入侵，人类觉醒各类职业··",
+   "summary": "凶兽入侵，人类觉醒各类职业··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 50,
@@ -1697,17 +1697,17 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 50,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "少年陈凡觉醒“阿姨寻宝系统”，",
-   "简介": "少年陈凡觉醒“阿姨寻宝系统”，",
-   "description": "少年陈凡觉醒“阿姨寻宝系统”，",
-   "summary": "少年陈凡觉醒“阿姨寻宝系统”，",
+   "desc": "",
+   "简介": "",
+   "description": "",
+   "summary": "",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   }
  ],
  "dedup": [],
- "prev_date": "20261127",
- "updated_at": "2026-11-28",
+ "prev_date": "20261128",
+ "updated_at": "2026-11-29",
  "history_dates": [
   "20261029",
   "20261030",
@@ -1739,7 +1739,8 @@ window.BAIDU_RANK_JINGPIN = {
   "20261125",
   "20261126",
   "20261127",
-  "20261128"
+  "20261128",
+  "20261129"
  ],
  "data": [
   {
@@ -1773,7 +1774,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "学、卖血、替人坐牢，孤苦病·",
    "summary": "学、卖血、替人坐牢，孤苦病·",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 2,
@@ -1806,7 +1807,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "本剧为性别错位轻奇幻喜剧，校",
    "summary": "本剧为性别错位轻奇幻喜剧，校",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 3,
@@ -1839,7 +1840,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "李向阳重生回到1970 年，前世",
    "summary": "李向阳重生回到1970 年，前世",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 4,
@@ -1872,7 +1873,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "诡异游戏“墨梦复苏”，觉醒SS...",
    "summary": "诡异游戏“墨梦复苏”，觉醒SS...",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 5,
@@ -1905,7 +1906,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "大夏连年天灾，国师断言紫微星降世后宫可救万民。她身怀龙",
    "summary": "大夏连年天灾，国师断言紫微星降世后宫可救万民。她身怀龙",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 6,
@@ -1938,7 +1939,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "王汉云前世操劳病逝，重生1983年果断分家掌家。她疼",
    "summary": "王汉云前世操劳病逝，重生1983年果断分家掌家。她疼",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 7,
@@ -1971,7 +1972,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "陆阳重生回80年代，摆脱原生家",
    "summary": "陆阳重生回80年代，摆脱原生家",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 8,
@@ -2004,7 +2005,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "现代古籍修复师沈清辞穿越到古",
    "summary": "现代古籍修复师沈清辞穿越到古",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 9,
@@ -2032,12 +2033,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 9,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "身前往与世隔绝的青山镇。然··",
-   "简介": "身前往与世隔绝的青山镇。然··",
-   "description": "身前往与世隔绝的青山镇。然··",
-   "summary": "身前往与世隔绝的青山镇。然··",
+   "desc": "江玄爷爷病重，为救回爷爷，孤",
+   "简介": "江玄爷爷病重，为救回爷爷，孤",
+   "description": "江玄爷爷病重，为救回爷爷，孤",
+   "summary": "江玄爷爷病重，为救回爷爷，孤",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 10,
@@ -2065,12 +2066,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 10,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "海事廉洁AI微短剧，共6集，以",
-   "简介": "海事廉洁AI微短剧，共6集，以",
-   "description": "海事廉洁AI微短剧，共6集，以",
-   "summary": "海事廉洁AI微短剧，共6集，以",
+   "desc": "海事廉洁AI微短剧，共6集，以·",
+   "简介": "海事廉洁AI微短剧，共6集，以·",
+   "description": "海事廉洁AI微短剧，共6集，以·",
+   "summary": "海事廉洁AI微短剧，共6集，以·",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 11,
@@ -2103,7 +2104,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "城隍庙杂役孙圣饱受欺凌，因扮",
    "summary": "城隍庙杂役孙圣饱受欺凌，因扮",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 12,
@@ -2131,12 +2132,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 12,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "登上诡异海域的渔船。面对凶··",
-   "简介": "登上诡异海域的渔船。面对凶··",
-   "description": "登上诡异海域的渔船。面对凶··",
-   "summary": "登上诡异海域的渔船。面对凶··",
+   "desc": "林天为救治患怪病的弟弟，孤身",
+   "简介": "林天为救治患怪病的弟弟，孤身",
+   "description": "林天为救治患怪病的弟弟，孤身",
+   "summary": "林天为救治患怪病的弟弟，孤身",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 13,
@@ -2164,12 +2165,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 13,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "死之友讨回公道。乔府暗流涌···",
-   "简介": "死之友讨回公道。乔府暗流涌···",
-   "description": "死之友讨回公道。乔府暗流涌···",
-   "summary": "死之友讨回公道。乔府暗流涌···",
+   "desc": "死之友讨回公道。乔府暗流涌··",
+   "简介": "死之友讨回公道。乔府暗流涌··",
+   "description": "死之友讨回公道。乔府暗流涌··",
+   "summary": "死之友讨回公道。乔府暗流涌··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 14,
@@ -2202,7 +2203,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "血月高悬，诡异降临。怪物以人",
    "summary": "血月高悬，诡异降临。怪物以人",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 15,
@@ -2235,7 +2236,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "校园家长足球赛开启，优胜者可",
    "summary": "校园家长足球赛开启，优胜者可",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 16,
@@ -2263,12 +2264,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 16,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "",
-   "简介": "",
-   "description": "",
-   "summary": "",
+   "desc": "弧儿云沧为洗刷",
+   "简介": "弧儿云沧为洗刷",
+   "description": "弧儿云沧为洗刷",
+   "summary": "弧儿云沧为洗刷",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 17,
@@ -2296,12 +2297,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 17,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "孙悟空本想在花果山躺平养老，",
-   "简介": "孙悟空本想在花果山躺平养老，",
-   "description": "孙悟空本想在花果山躺平养老，",
-   "summary": "孙悟空本想在花果山躺平养老，",
+   "desc": "没想到天庭、妖界、佛门竟接··",
+   "简介": "没想到天庭、妖界、佛门竟接··",
+   "description": "没想到天庭、妖界、佛门竟接··",
+   "summary": "没想到天庭、妖界、佛门竟接··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 18,
@@ -2329,12 +2330,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 18,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "故事以东汉末年天下大乱、群雄",
-   "简介": "故事以东汉末年天下大乱、群雄",
-   "description": "故事以东汉末年天下大乱、群雄",
-   "summary": "故事以东汉末年天下大乱、群雄",
+   "desc": "并起为背景，现代图书管理员··",
+   "简介": "并起为背景，现代图书管理员··",
+   "description": "并起为背景，现代图书管理员··",
+   "summary": "并起为背景，现代图书管理员··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 19,
@@ -2367,7 +2368,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "界，苏墨怀瑞华夏万干生灵图···",
    "summary": "界，苏墨怀瑞华夏万干生灵图···",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 20,
@@ -2395,12 +2396,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 20,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "澜，惊见自己第七代嫡孙女谢··",
-   "简介": "澜，惊见自己第七代嫡孙女谢··",
-   "description": "澜，惊见自己第七代嫡孙女谢··",
-   "summary": "澜，惊见自己第七代嫡孙女谢··",
+   "desc": "澜，惊见自己第七代嫡孙女谢···",
+   "简介": "澜，惊见自己第七代嫡孙女谢···",
+   "description": "澜，惊见自己第七代嫡孙女谢···",
+   "summary": "澜，惊见自己第七代嫡孙女谢···",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 21,
@@ -2433,7 +2434,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "程煜在考古现场意外穿越成武道",
    "summary": "程煜在考古现场意外穿越成武道",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 22,
@@ -2461,19 +2462,19 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 22,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "宋溪月，因七年前意外生女受··",
-   "简介": "宋溪月，因七年前意外生女受··",
-   "description": "宋溪月，因七年前意外生女受··",
-   "summary": "宋溪月，因七年前意外生女受··",
+   "desc": "八零年代，青山村“杀猪西施",
+   "简介": "八零年代，青山村“杀猪西施",
+   "description": "八零年代，青山村“杀猪西施",
+   "summary": "八零年代，青山村“杀猪西施",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 23,
    "rank_no": 23,
-   "title": "诡异复苏：我直接成立749局",
-   "name": "诡异复苏：我直接成立749局",
-   "剧名": "诡异复苏：我直接成立749局",
+   "title": "异复苏：我直接成立749局",
+   "name": "异复苏：我直接成立749局",
+   "剧名": "异复苏：我直接成立749局",
    "cat": "漫剧",
    "分类": "漫剧",
    "series_type": "漫剧",
@@ -2494,12 +2495,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": null,
    "trend": "new",
    "trend_text": "新",
-   "desc": "入了国安部，却恰逢蓝星诡异··",
-   "简介": "入了国安部，却恰逢蓝星诡异··",
-   "description": "入了国安部，却恰逢蓝星诡异··",
-   "summary": "入了国安部，却恰逢蓝星诡异··",
+   "desc": "",
+   "简介": "",
+   "description": "",
+   "summary": "",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 24,
@@ -2532,7 +2533,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "蜜林薇薇谋害，重生为一只纯··",
    "summary": "蜜林薇薇谋害，重生为一只纯··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 25,
@@ -2560,12 +2561,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 25,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "",
-   "简介": "",
-   "description": "",
-   "summary": "",
+   "desc": "赢家弃少赢轩因未觉醒异能，被",
+   "简介": "赢家弃少赢轩因未觉醒异能，被",
+   "description": "赢家弃少赢轩因未觉醒异能，被",
+   "summary": "赢家弃少赢轩因未觉醒异能，被",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 26,
@@ -2598,7 +2599,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "人，却换来冷漠与误解。失望··",
    "summary": "人，却换来冷漠与误解。失望··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 27,
@@ -2626,12 +2627,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 27,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "杜克后卫马克，被嘲“软脚虾”.··",
-   "简介": "杜克后卫马克，被嘲“软脚虾”.··",
-   "description": "杜克后卫马克，被嘲“软脚虾”.··",
-   "summary": "杜克后卫马克，被嘲“软脚虾”.··",
+   "desc": "连续两年错失NCAA决赛绝杀的",
+   "简介": "连续两年错失NCAA决赛绝杀的",
+   "description": "连续两年错失NCAA决赛绝杀的",
+   "summary": "连续两年错失NCAA决赛绝杀的",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 28,
@@ -2659,12 +2660,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 28,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "文明传承断层，龙国在神明播擂··",
-   "简介": "文明传承断层，龙国在神明播擂··",
-   "description": "文明传承断层，龙国在神明播擂··",
-   "summary": "文明传承断层，龙国在神明播擂··",
+   "desc": "文明传承断层，龙国在神明擂···",
+   "简介": "文明传承断层，龙国在神明擂···",
+   "description": "文明传承断层，龙国在神明擂···",
+   "summary": "文明传承断层，龙国在神明擂···",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 29,
@@ -2692,12 +2693,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 29,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "苏”世界，获SSS级死亡回档天·",
-   "简介": "苏”世界，获SSS级死亡回档天·",
-   "description": "苏”世界，获SSS级死亡回档天·",
-   "summary": "苏”世界，获SSS级死亡回档天·",
+   "desc": "苏”世界，获SSS级死亡回档天",
+   "简介": "苏”世界，获SSS级死亡回档天",
+   "description": "苏”世界，获SSS级死亡回档天",
+   "summary": "苏”世界，获SSS级死亡回档天",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 30,
@@ -2730,14 +2731,14 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "陈阳穿越到御兽世界，竟成了一",
    "summary": "陈阳穿越到御兽世界，竟成了一",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 31,
    "rank_no": 31,
-   "title": "高武：开局觉醒四大兽",
-   "name": "高武：开局觉醒四大兽",
-   "剧名": "高武：开局觉醒四大兽",
+   "title": "高武：开局觉醒四大凶兽",
+   "name": "高武：开局觉醒四大凶兽",
+   "剧名": "高武：开局觉醒四大凶兽",
    "cat": "漫剧",
    "分类": "漫剧",
    "series_type": "漫剧",
@@ -2758,12 +2759,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": null,
    "trend": "new",
    "trend_text": "新",
-   "desc": "姐姐的眼泪，父亲的断脉，家族",
-   "简介": "姐姐的眼泪，父亲的断脉，家族",
-   "description": "姐姐的眼泪，父亲的断脉，家族",
-   "summary": "姐姐的眼泪，父亲的断脉，家族",
+   "desc": "的废墟，这一切将江尘逼入绝··",
+   "简介": "的废墟，这一切将江尘逼入绝··",
+   "description": "的废墟，这一切将江尘逼入绝··",
+   "summary": "的废墟，这一切将江尘逼入绝··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 32,
@@ -2796,7 +2797,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "",
    "summary": "",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 33,
@@ -2829,7 +2830,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "现代压力管理大师周衍，在周瑜",
    "summary": "现代压力管理大师周衍，在周瑜",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 34,
@@ -2862,7 +2863,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "在叶思媚五岁那年，算命先生说",
    "summary": "在叶思媚五岁那年，算命先生说",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 35,
@@ -2895,7 +2896,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "青云剑宗圣女沈寂月浴血奋战却",
    "summary": "青云剑宗圣女沈寂月浴血奋战却",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 36,
@@ -2928,7 +2929,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "1978年，沿海渔村孤儿陈江河在",
    "summary": "1978年，沿海渔村孤儿陈江河在",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 37,
@@ -2956,12 +2957,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 37,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "男主林业穿越到一个纹身世界",
-   "简介": "男主林业穿越到一个纹身世界",
-   "description": "男主林业穿越到一个纹身世界",
-   "summary": "男主林业穿越到一个纹身世界",
+   "desc": "开局觉醒天道纹身（河童）失·",
+   "简介": "开局觉醒天道纹身（河童）失·",
+   "description": "开局觉醒天道纹身（河童）失·",
+   "summary": "开局觉醒天道纹身（河童）失·",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 38,
@@ -2994,7 +2995,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "在80年代变革的浪潮中，背负着",
    "summary": "在80年代变革的浪潮中，背负着",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 39,
@@ -3022,19 +3023,19 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 39,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "",
-   "简介": "",
-   "description": "",
-   "summary": "",
+   "desc": "激活复仇系统，开局获得无限··",
+   "简介": "激活复仇系统，开局获得无限··",
+   "description": "激活复仇系统，开局获得无限··",
+   "summary": "激活复仇系统，开局获得无限··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 40,
    "rank_no": 40,
-   "title": "重返90:我在雪乡当货王",
-   "name": "重返90:我在雪乡当货王",
-   "剧名": "重返90:我在雪乡当货王",
+   "title": "重返90：我在雪乡当货王",
+   "name": "重返90：我在雪乡当货王",
+   "剧名": "重返90：我在雪乡当货王",
    "cat": "漫剧",
    "分类": "漫剧",
    "series_type": "漫剧",
@@ -3055,12 +3056,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": null,
    "trend": "new",
    "trend_text": "新",
-   "desc": "统”穿越回90年代雪鹿村，在··",
-   "简介": "统”穿越回90年代雪鹿村，在··",
-   "description": "统”穿越回90年代雪鹿村，在··",
-   "summary": "统”穿越回90年代雪鹿村，在··",
+   "desc": "统”穿越回90年代雪鹿村，在·",
+   "简介": "统”穿越回90年代雪鹿村，在·",
+   "description": "统”穿越回90年代雪鹿村，在·",
+   "summary": "统”穿越回90年代雪鹿村，在·",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 41,
@@ -3088,12 +3089,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 41,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "李易穿越成大乾废太子，觉醒娶",
-   "简介": "李易穿越成大乾废太子，觉醒娶",
-   "description": "李易穿越成大乾废太子，觉醒娶",
-   "summary": "李易穿越成大乾废太子，觉醒娶",
+   "desc": "",
+   "简介": "",
+   "description": "",
+   "summary": "",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 42,
@@ -3121,12 +3122,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 42,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "被退婚、被家族抛弃的双F级···",
-   "简介": "被退婚、被家族抛弃的双F级···",
-   "description": "被退婚、被家族抛弃的双F级···",
-   "summary": "被退婚、被家族抛弃的双F级···",
+   "desc": "被退婚、被家族抛弃的双F级··",
+   "简介": "被退婚、被家族抛弃的双F级··",
+   "description": "被退婚、被家族抛弃的双F级··",
+   "summary": "被退婚、被家族抛弃的双F级··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 43,
@@ -3154,19 +3155,19 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 43,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "国运求生游戏降临，气温骤降至",
-   "简介": "国运求生游戏降临，气温骤降至",
-   "description": "国运求生游戏降临，气温骤降至",
-   "summary": "国运求生游戏降临，气温骤降至",
+   "desc": "绝对零度，选手死亡所属国家··",
+   "简介": "绝对零度，选手死亡所属国家··",
+   "description": "绝对零度，选手死亡所属国家··",
+   "summary": "绝对零度，选手死亡所属国家··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 44,
    "rank_no": 44,
-   "title": "天道咒？抱歉我无敌了",
-   "name": "天道咒？抱歉我无敌了",
-   "剧名": "天道咒？抱歉我无敌了",
+   "title": "天道诅咒？抱歉我无敌了",
+   "name": "天道诅咒？抱歉我无敌了",
+   "剧名": "天道诅咒？抱歉我无敌了",
    "cat": "漫剧",
    "分类": "漫剧",
    "series_type": "漫剧",
@@ -3184,15 +3185,15 @@ window.BAIDU_RANK_JINGPIN = {
    "hot_num": 1550000,
    "heat_metric": "播放",
    "heat_label": "播放(万)",
-   "rank_prev": 44,
-   "trend": "flat",
-   "trend_text": "—",
+   "rank_prev": null,
+   "trend": "new",
+   "trend_text": "新",
    "desc": "穿越者秦浩天生遭天道诅咒、实",
    "简介": "穿越者秦浩天生遭天道诅咒、实",
    "description": "穿越者秦浩天生遭天道诅咒、实",
    "summary": "穿越者秦浩天生遭天道诅咒、实",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 45,
@@ -3220,12 +3221,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 45,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "山村，却发现整个村庄五年前··",
-   "简介": "山村，却发现整个村庄五年前··",
-   "description": "山村，却发现整个村庄五年前··",
-   "summary": "山村，却发现整个村庄五年前··",
+   "desc": "快递员张不二接到爷爷电话回到",
+   "简介": "快递员张不二接到爷爷电话回到",
+   "description": "快递员张不二接到爷爷电话回到",
+   "summary": "快递员张不二接到爷爷电话回到",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 46,
@@ -3253,12 +3254,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 46,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "",
-   "简介": "",
-   "description": "",
-   "summary": "",
+   "desc": "百岁罗寿宴之日，秦长生满心期待",
+   "简介": "百岁罗寿宴之日，秦长生满心期待",
+   "description": "百岁罗寿宴之日，秦长生满心期待",
+   "summary": "百岁罗寿宴之日，秦长生满心期待",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 47,
@@ -3291,7 +3292,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "罗柏是一位“全职业满级”的游戏",
    "summary": "罗柏是一位“全职业满级”的游戏",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 48,
@@ -3324,7 +3325,7 @@ window.BAIDU_RANK_JINGPIN = {
    "description": "异次元融合世界，凶兽入侵，御",
    "summary": "异次元融合世界，凶兽入侵，御",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 49,
@@ -3352,12 +3353,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 49,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "凶兽入侵，人类觉醒各类职业·",
-   "简介": "凶兽入侵，人类觉醒各类职业·",
-   "description": "凶兽入侵，人类觉醒各类职业·",
-   "summary": "凶兽入侵，人类觉醒各类职业·",
+   "desc": "凶兽入侵，人类觉醒各类职业··",
+   "简介": "凶兽入侵，人类觉醒各类职业··",
+   "description": "凶兽入侵，人类觉醒各类职业··",
+   "summary": "凶兽入侵，人类觉醒各类职业··",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   },
   {
    "rank": 50,
@@ -3385,12 +3386,12 @@ window.BAIDU_RANK_JINGPIN = {
    "rank_prev": 50,
    "trend": "flat",
    "trend_text": "—",
-   "desc": "少年陈凡觉醒“阿姨寻宝系统”，",
-   "简介": "少年陈凡觉醒“阿姨寻宝系统”，",
-   "description": "少年陈凡觉醒“阿姨寻宝系统”，",
-   "summary": "少年陈凡觉醒“阿姨寻宝系统”，",
+   "desc": "",
+   "简介": "",
+   "description": "",
+   "summary": "",
    "board": "精品榜",
-   "date": "20261128"
+   "date": "20261129"
   }
  ],
  "genre_coverage": {
