@@ -1,7 +1,7 @@
 {
  "ok": true,
  "code": 0,
- "generated_at": "2026-12-02",
+ "generated_at": "2026-12-04",
  "platform": "百度",
  "channel": "短剧",
  "board_count": 3,
@@ -11,13 +11,13 @@
    "board": "热播榜",
    "board_code": "hot",
    "update_freq": "daily",
-   "latest_date": "20261202",
-   "count": 50,
+   "latest_date": "20261204",
+   "count": 96,
    "breakdown": {
-    "漫剧": 50,
+    "漫剧": 96,
     "AI剧": 0
    },
-   "heat_metric": "播放",
+   "heat_metric": "热度",
    "active": true,
    "retired_note": null,
    "history_dates": [
@@ -63,11 +63,49 @@
     "20261129",
     "20261130",
     "20261201",
-    "20261202"
+    "20261202",
+    "20261203",
+    "20261204"
    ],
-   "history_count": 43,
-   "genre_coverage": "1/50（回填 1）",
-   "dedup": [],
+   "history_count": 45,
+   "genre_coverage": "90/96（回填 0）",
+   "dedup": [
+    {
+     "board": "热播榜",
+     "title": "我躲在废丹房，苟成了",
+     "rank": 38,
+     "kept_title": "我躲在废丹房，苟成了",
+     "kept_rank": 15
+    },
+    {
+     "board": "热播榜",
+     "title": "手搓黑科技坦克，上路被追尾",
+     "rank": 23,
+     "kept_title": "手搓黑科技坦克，上路被追尾",
+     "kept_rank": 18
+    },
+    {
+     "board": "热播榜",
+     "title": "坐牢三年，出狱我成豪门执剑人",
+     "rank": 32,
+     "kept_title": "坐牢三年，出狱我成豪门执剑人",
+     "kept_rank": 25
+    },
+    {
+     "board": "热播榜",
+     "title": "黄金瞳之开挂的人生",
+     "rank": 65,
+     "kept_title": "黄金瞳之开挂的人生",
+     "kept_rank": 60
+    },
+    {
+     "board": "热播榜",
+     "title": "你签开除令，我收回公",
+     "rank": 70,
+     "kept_title": "你签开除令，我收回公",
+     "kept_rank": 37
+    }
+   ],
    "json": "api/rank/hot.json",
    "js": "api/rank/hot.js",
    "history_pattern": "api/history/hot/{YYYYMMDD}.json"
@@ -76,13 +114,13 @@
    "board": "新剧榜",
    "board_code": "new",
    "update_freq": "daily",
-   "latest_date": "20261202",
-   "count": 50,
+   "latest_date": "20261204",
+   "count": 99,
    "breakdown": {
-    "漫剧": 50,
+    "漫剧": 99,
     "AI剧": 0
    },
-   "heat_metric": "播放",
+   "heat_metric": "热度",
    "active": true,
    "retired_note": null,
    "history_dates": [
@@ -128,10 +166,12 @@
     "20261129",
     "20261130",
     "20261201",
-    "20261202"
+    "20261202",
+    "20261203",
+    "20261204"
    ],
-   "history_count": 43,
-   "genre_coverage": "0/50（回填 0）",
+   "history_count": 45,
+   "genre_coverage": "93/99（回填 0）",
    "dedup": [
     {
      "board": "新剧榜",
@@ -167,6 +207,20 @@
      "rank": 16,
      "kept_title": "三千重甲在手，扶大明之将倾",
      "kept_rank": 21
+    },
+    {
+     "board": "新剧榜",
+     "title": "流放蛮荒，逆境闯新局",
+     "rank": 46,
+     "kept_title": "流放蛮荒，逆境闯新局",
+     "kept_rank": 17
+    },
+    {
+     "board": "新剧榜",
+     "title": "摊牌后前妻她爆全球",
+     "rank": 74,
+     "kept_title": "摊牌后前妻她爆全球",
+     "kept_rank": 78
     }
    ],
    "json": "api/rank/new.json",
@@ -177,13 +231,13 @@
    "board": "精品榜",
    "board_code": "jingpin",
    "update_freq": "weekly",
-   "latest_date": "20261202",
-   "count": 50,
+   "latest_date": "20261204",
+   "count": 100,
    "breakdown": {
-    "漫剧": 50,
+    "漫剧": 100,
     "AI剧": 0
    },
-   "heat_metric": "播放",
+   "heat_metric": "热度",
    "active": true,
    "retired_note": null,
    "history_dates": [
@@ -221,10 +275,12 @@
     "20261129",
     "20261130",
     "20261201",
-    "20261202"
+    "20261202",
+    "20261203",
+    "20261204"
    ],
-   "history_count": 35,
-   "genre_coverage": "0/50（回填 0）",
+   "history_count": 37,
+   "genre_coverage": "94/100（回填 2）",
    "dedup": [],
    "json": "api/rank/jingpin.json",
    "js": "api/rank/jingpin.js",
