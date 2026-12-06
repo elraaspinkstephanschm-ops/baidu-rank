@@ -1,7 +1,7 @@
 {
  "ok": true,
  "code": 0,
- "generated_at": "2026-12-04",
+ "generated_at": "2026-12-06",
  "platform": "百度",
  "channel": "短剧",
  "board_count": 3,
@@ -11,11 +11,11 @@
    "board": "热播榜",
    "board_code": "hot",
    "update_freq": "daily",
-   "latest_date": "20261204",
+   "latest_date": "20261206",
    "count": 96,
    "breakdown": {
-    "漫剧": 96,
-    "AI剧": 0
+    "漫剧": 49,
+    "AI剧": 47
    },
    "heat_metric": "热度",
    "active": true,
@@ -65,10 +65,11 @@
     "20261201",
     "20261202",
     "20261203",
-    "20261204"
+    "20261204",
+    "20261206"
    ],
-   "history_count": 45,
-   "genre_coverage": "90/96（回填 0）",
+   "history_count": 46,
+   "genre_coverage": "90/96（回填 7）",
    "dedup": [
     {
      "board": "热播榜",
@@ -114,11 +115,11 @@
    "board": "新剧榜",
    "board_code": "new",
    "update_freq": "daily",
-   "latest_date": "20261204",
-   "count": 99,
+   "latest_date": "20261206",
+   "count": 98,
    "breakdown": {
-    "漫剧": 99,
-    "AI剧": 0
+    "漫剧": 49,
+    "AI剧": 49
    },
    "heat_metric": "热度",
    "active": true,
@@ -168,10 +169,11 @@
     "20261201",
     "20261202",
     "20261203",
-    "20261204"
+    "20261204",
+    "20261206"
    ],
-   "history_count": 45,
-   "genre_coverage": "93/99（回填 0）",
+   "history_count": 46,
+   "genre_coverage": "93/98（回填 10）",
    "dedup": [
     {
      "board": "新剧榜",
@@ -231,11 +233,11 @@
    "board": "精品榜",
    "board_code": "jingpin",
    "update_freq": "weekly",
-   "latest_date": "20261204",
-   "count": 100,
+   "latest_date": "20261206",
+   "count": 97,
    "breakdown": {
-    "漫剧": 100,
-    "AI剧": 0
+    "漫剧": 50,
+    "AI剧": 47
    },
    "heat_metric": "热度",
    "active": true,
@@ -277,10 +279,11 @@
     "20261201",
     "20261202",
     "20261203",
-    "20261204"
+    "20261204",
+    "20261206"
    ],
-   "history_count": 37,
-   "genre_coverage": "94/100（回填 2）",
+   "history_count": 38,
+   "genre_coverage": "91/97（回填 10）",
    "dedup": [],
    "json": "api/rank/jingpin.json",
    "js": "api/rank/jingpin.js",
