@@ -1,7 +1,7 @@
 {
  "ok": true,
  "code": 0,
- "generated_at": "2026-12-06",
+ "generated_at": "2026-12-08",
  "platform": "百度",
  "channel": "短剧",
  "board_count": 3,
@@ -11,11 +11,11 @@
    "board": "热播榜",
    "board_code": "hot",
    "update_freq": "daily",
-   "latest_date": "20261206",
-   "count": 96,
+   "latest_date": "20261208",
+   "count": 100,
    "breakdown": {
-    "漫剧": 49,
-    "AI剧": 47
+    "漫剧": 50,
+    "AI剧": 50
    },
    "heat_metric": "热度",
    "active": true,
@@ -66,10 +66,12 @@
     "20261202",
     "20261203",
     "20261204",
-    "20261206"
+    "20261206",
+    "20261207",
+    "20261208"
    ],
-   "history_count": 46,
-   "genre_coverage": "90/96（回填 7）",
+   "history_count": 48,
+   "genre_coverage": "100/100（回填 3）",
    "dedup": [
     {
      "board": "热播榜",
@@ -115,11 +117,11 @@
    "board": "新剧榜",
    "board_code": "new",
    "update_freq": "daily",
-   "latest_date": "20261206",
-   "count": 98,
+   "latest_date": "20261208",
+   "count": 100,
    "breakdown": {
-    "漫剧": 49,
-    "AI剧": 49
+    "漫剧": 50,
+    "AI剧": 50
    },
    "heat_metric": "热度",
    "active": true,
@@ -170,10 +172,12 @@
     "20261202",
     "20261203",
     "20261204",
-    "20261206"
+    "20261206",
+    "20261207",
+    "20261208"
    ],
-   "history_count": 46,
-   "genre_coverage": "93/98（回填 10）",
+   "history_count": 48,
+   "genre_coverage": "100/100（回填 3）",
    "dedup": [
     {
      "board": "新剧榜",
@@ -233,11 +237,11 @@
    "board": "精品榜",
    "board_code": "jingpin",
    "update_freq": "weekly",
-   "latest_date": "20261206",
-   "count": 97,
+   "latest_date": "20261208",
+   "count": 99,
    "breakdown": {
-    "漫剧": 50,
-    "AI剧": 47
+    "漫剧": 49,
+    "AI剧": 50
    },
    "heat_metric": "热度",
    "active": true,
@@ -280,11 +284,28 @@
     "20261202",
     "20261203",
     "20261204",
-    "20261206"
+    "20261206",
+    "20261207",
+    "20261208"
    ],
-   "history_count": 38,
-   "genre_coverage": "91/97（回填 10）",
-   "dedup": [],
+   "history_count": 40,
+   "genre_coverage": "95/99（回填 1）",
+   "dedup": [
+    {
+     "board": "精品榜",
+     "title": "铁血宣府卒第三季",
+     "rank": 72,
+     "kept_title": "铁血宣府卒第三季",
+     "kept_rank": 59
+    },
+    {
+     "board": "精品榜",
+     "title": "铁血宣府卒第三季",
+     "rank": 22,
+     "kept_title": "铁血宣府卒第三季",
+     "kept_rank": 10
+    }
+   ],
    "json": "api/rank/jingpin.json",
    "js": "api/rank/jingpin.js",
    "history_pattern": "api/history/jingpin/{YYYYMMDD}.json"
