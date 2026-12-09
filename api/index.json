@@ -1,7 +1,7 @@
 {
  "ok": true,
  "code": 0,
- "generated_at": "2026-12-08",
+ "generated_at": "2026-12-09",
  "platform": "百度",
  "channel": "短剧",
  "board_count": 3,
@@ -11,11 +11,11 @@
    "board": "热播榜",
    "board_code": "hot",
    "update_freq": "daily",
-   "latest_date": "20261208",
+   "latest_date": "20261209",
    "count": 100,
    "breakdown": {
-    "漫剧": 50,
-    "AI剧": 50
+    "漫剧": 100,
+    "AI剧": 0
    },
    "heat_metric": "热度",
    "active": true,
@@ -68,10 +68,11 @@
     "20261204",
     "20261206",
     "20261207",
-    "20261208"
+    "20261208",
+    "20261209"
    ],
-   "history_count": 48,
-   "genre_coverage": "100/100（回填 3）",
+   "history_count": 49,
+   "genre_coverage": "100/100（回填 1）",
    "dedup": [
     {
      "board": "热播榜",
@@ -117,11 +118,11 @@
    "board": "新剧榜",
    "board_code": "new",
    "update_freq": "daily",
-   "latest_date": "20261208",
+   "latest_date": "20261209",
    "count": 100,
    "breakdown": {
-    "漫剧": 50,
-    "AI剧": 50
+    "漫剧": 100,
+    "AI剧": 0
    },
    "heat_metric": "热度",
    "active": true,
@@ -174,10 +175,11 @@
     "20261204",
     "20261206",
     "20261207",
-    "20261208"
+    "20261208",
+    "20261209"
    ],
-   "history_count": 48,
-   "genre_coverage": "100/100（回填 3）",
+   "history_count": 49,
+   "genre_coverage": "99/100（回填 3）",
    "dedup": [
     {
      "board": "新剧榜",
@@ -237,11 +239,11 @@
    "board": "精品榜",
    "board_code": "jingpin",
    "update_freq": "weekly",
-   "latest_date": "20261208",
-   "count": 99,
+   "latest_date": "20261209",
+   "count": 100,
    "breakdown": {
-    "漫剧": 49,
-    "AI剧": 50
+    "漫剧": 100,
+    "AI剧": 0
    },
    "heat_metric": "热度",
    "active": true,
@@ -286,10 +288,11 @@
     "20261204",
     "20261206",
     "20261207",
-    "20261208"
+    "20261208",
+    "20261209"
    ],
-   "history_count": 40,
-   "genre_coverage": "95/99（回填 1）",
+   "history_count": 41,
+   "genre_coverage": "97/100（回填 1）",
    "dedup": [
     {
      "board": "精品榜",
@@ -297,13 +300,6 @@
      "rank": 72,
      "kept_title": "铁血宣府卒第三季",
      "kept_rank": 59
-    },
-    {
-     "board": "精品榜",
-     "title": "铁血宣府卒第三季",
-     "rank": 22,
-     "kept_title": "铁血宣府卒第三季",
-     "kept_rank": 10
     }
    ],
    "json": "api/rank/jingpin.json",
