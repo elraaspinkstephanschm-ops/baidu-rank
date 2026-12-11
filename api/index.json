@@ -1,7 +1,7 @@
 {
  "ok": true,
  "code": 0,
- "generated_at": "2026-12-10",
+ "generated_at": "2026-12-11",
  "platform": "百度",
  "channel": "短剧",
  "board_count": 3,
@@ -11,7 +11,7 @@
    "board": "热播榜",
    "board_code": "hot",
    "update_freq": "daily",
-   "latest_date": "20261210",
+   "latest_date": "20261211",
    "count": 100,
    "breakdown": {
     "漫剧": 100,
@@ -70,10 +70,11 @@
     "20261207",
     "20261208",
     "20261209",
-    "20261210"
+    "20261210",
+    "20261211"
    ],
-   "history_count": 50,
-   "genre_coverage": "100/100（回填 0）",
+   "history_count": 51,
+   "genre_coverage": "99/100（回填 1）",
    "dedup": [
     {
      "board": "热播榜",
@@ -119,7 +120,7 @@
    "board": "新剧榜",
    "board_code": "new",
    "update_freq": "daily",
-   "latest_date": "20261210",
+   "latest_date": "20261211",
    "count": 100,
    "breakdown": {
     "漫剧": 100,
@@ -178,10 +179,11 @@
     "20261207",
     "20261208",
     "20261209",
-    "20261210"
+    "20261210",
+    "20261211"
    ],
-   "history_count": 50,
-   "genre_coverage": "100/100（回填 0）",
+   "history_count": 51,
+   "genre_coverage": "99/100（回填 1）",
    "dedup": [
     {
      "board": "新剧榜",
@@ -241,7 +243,7 @@
    "board": "精品榜",
    "board_code": "jingpin",
    "update_freq": "weekly",
-   "latest_date": "20261210",
+   "latest_date": "20261211",
    "count": 100,
    "breakdown": {
     "漫剧": 100,
@@ -292,10 +294,11 @@
     "20261207",
     "20261208",
     "20261209",
-    "20261210"
+    "20261210",
+    "20261211"
    ],
-   "history_count": 42,
-   "genre_coverage": "97/100（回填 0）",
+   "history_count": 43,
+   "genre_coverage": "97/100（回填 1）",
    "dedup": [
     {
      "board": "精品榜",
