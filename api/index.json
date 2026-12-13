@@ -1,7 +1,7 @@
 {
  "ok": true,
  "code": 0,
- "generated_at": "2026-12-11",
+ "generated_at": "2026-12-12",
  "platform": "百度",
  "channel": "短剧",
  "board_count": 3,
@@ -11,7 +11,7 @@
    "board": "热播榜",
    "board_code": "hot",
    "update_freq": "daily",
-   "latest_date": "20261211",
+   "latest_date": "20261212",
    "count": 100,
    "breakdown": {
     "漫剧": 100,
@@ -71,10 +71,11 @@
     "20261208",
     "20261209",
     "20261210",
-    "20261211"
+    "20261211",
+    "20261212"
    ],
-   "history_count": 51,
-   "genre_coverage": "99/100（回填 1）",
+   "history_count": 52,
+   "genre_coverage": "100/100（回填 3）",
    "dedup": [
     {
      "board": "热播榜",
@@ -120,7 +121,7 @@
    "board": "新剧榜",
    "board_code": "new",
    "update_freq": "daily",
-   "latest_date": "20261211",
+   "latest_date": "20261212",
    "count": 100,
    "breakdown": {
     "漫剧": 100,
@@ -180,10 +181,11 @@
     "20261208",
     "20261209",
     "20261210",
-    "20261211"
+    "20261211",
+    "20261212"
    ],
-   "history_count": 51,
-   "genre_coverage": "99/100（回填 1）",
+   "history_count": 52,
+   "genre_coverage": "99/100（回填 3）",
    "dedup": [
     {
      "board": "新剧榜",
@@ -243,10 +245,10 @@
    "board": "精品榜",
    "board_code": "jingpin",
    "update_freq": "weekly",
-   "latest_date": "20261211",
-   "count": 100,
+   "latest_date": "20261212",
+   "count": 99,
    "breakdown": {
-    "漫剧": 100,
+    "漫剧": 99,
     "AI剧": 0
    },
    "heat_metric": "热度",
@@ -295,10 +297,11 @@
     "20261208",
     "20261209",
     "20261210",
-    "20261211"
+    "20261211",
+    "20261212"
    ],
-   "history_count": 43,
-   "genre_coverage": "97/100（回填 1）",
+   "history_count": 44,
+   "genre_coverage": "96/99（回填 0）",
    "dedup": [
     {
      "board": "精品榜",
@@ -306,6 +309,13 @@
      "rank": 72,
      "kept_title": "铁血宣府卒第三季",
      "kept_rank": 59
+    },
+    {
+     "board": "精品榜",
+     "title": "铁血宣府卒第三季",
+     "rank": 69,
+     "kept_title": "铁血宣府卒第三季",
+     "kept_rank": 40
     }
    ],
    "json": "api/rank/jingpin.json",
